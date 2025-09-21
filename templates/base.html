@@ -1,0 +1,101 @@
+{% load static tailwind_tags %}
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    {% tailwind_css %}
+    <title>{% block title %}Influencer Marketplace{% endblock %}</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+  </head>
+
+  <body class="bg-gray-50 min-h-screen">
+    <!-- Include Navbar -->
+    {% include 'navbar.html' %}
+
+    <!-- Main Content -->
+    <main class="min-h-screen">{% block content %} {% endblock content %}</main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+      <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div class="col-span-1 md:col-span-2">
+            <div class="flex items-center mb-4">
+              <div
+                class="w-8 h-8 bg-gradient-to-r from-purple-600 to-pink-600 rounded-lg flex items-center justify-center"
+              >
+                <span class="text-white font-bold text-lg">IM</span>
+              </div>
+              <span class="ml-2 text-xl font-bold">InfluencerMarket</span>
+            </div>
+            <p class="text-gray-300 mb-4 max-w-md">
+              Connect brands with the perfect influencers for their campaigns. Discover, collaborate, and grow together
+              in the world of influencer marketing.
+            </p>
+            <div class="flex space-x-4">
+              <a href="#" class="text-gray-400 hover:text-white transition-colors duration-200">
+                <i class="fab fa-twitter text-xl"></i>
+              </a>
+              <a href="#" class="text-gray-400 hover:text-white transition-colors duration-200">
+                <i class="fab fa-facebook text-xl"></i>
+              </a>
+              <a href="#" class="text-gray-400 hover:text-white transition-colors duration-200">
+                <i class="fab fa-instagram text-xl"></i>
+              </a>
+              <a href="#" class="text-gray-400 hover:text-white transition-colors duration-200">
+                <i class="fab fa-linkedin text-xl"></i>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+            <ul class="space-y-2">
+              <li>
+                <a href="{% url 'home' %}" class="text-gray-300 hover:text-white transition-colors duration-200"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a href="{% url 'about' %}" class="text-gray-300 hover:text-white transition-colors duration-200"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a href="{% url 'services' %}" class="text-gray-300 hover:text-white transition-colors duration-200"
+                  >Services</a
+                >
+              </li>
+              <li>
+                <a href="{% url 'contact' %}" class="text-gray-300 hover:text-white transition-colors duration-200"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-semibold mb-4">Support</h3>
+            <ul class="space-y-2">
+              <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">Help Center</a></li>
+              <li>
+                <a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">Privacy Policy</a>
+              </li>
+              <li>
+                <a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">Terms of Service</a>
+              </li>
+              <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">FAQ</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+          <p class="text-gray-400">&copy; 2024 InfluencerMarket. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

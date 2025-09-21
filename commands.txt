@@ -1,0 +1,13 @@
+for production build
+   python manage.py tailwind build
+
+for development:
+      python manage.py tailwind start
+
+In templates:
+   {% load static tailwind_tags %}
+   {% tailwind_css %}
+
+
+Prmopt Description:
+I am creating an app for influencers marketplace where any company who wants to work with any influencer can connect with the influencer. This app has all registered influencers with the statistics of their followers and money they are asking for the collaboration or advertisement. 
